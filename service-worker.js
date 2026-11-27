@@ -1,5 +1,5 @@
-const CACHE = "planejador-viagens-v66";
-const ASSETS = ["./", "./index.html", "./styles.css?v=66", "./app.js?v=66", "./core.js?v=66", "./data.js?v=66", "./ui.js?v=66", "./services.js?v=66", "./mascaras.js?v=66", "./descobrir.js?v=66", "./voos.js?v=66", "./licenca.js?v=66", "./licenca_config.js?v=66", "./chave_publica_licenca.js?v=66", "./nacl-fast.min.js?v=66", "./manifest.webmanifest", "./icon.svg", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
+const CACHE = "planejador-viagens-v68";
+const ASSETS = ["./", "./index.html", "./styles.css?v=68", "./app.js?v=68", "./core.js?v=68", "./data.js?v=68", "./ui.js?v=68", "./services.js?v=68", "./mascaras.js?v=68", "./descobrir.js?v=68", "./voos.js?v=68", "./licenca.js?v=68", "./licenca_config.js?v=68", "./chave_publica_licenca.js?v=68", "./nacl-fast.min.js?v=68", "./manifest.webmanifest", "./icon.svg", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", event => {
   self.skipWaiting();

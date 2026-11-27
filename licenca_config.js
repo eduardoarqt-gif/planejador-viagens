@@ -2,7 +2,7 @@
    OBRIGATORIA: false = o app abre sem licença (mostra só o estado em Licença); true = sem licença válida só abre a tela de ativação.
    Para ligar a exigência: mude para true, suba a versão e publique (só depois de instalar a sua licença interna em cada aparelho). */
 export const LICENCA_CFG = {
-  OBRIGATORIA: false,
+  OBRIGATORIA: true,
   PRODUTO: "trips",
   VERSAO_FORMATO: 1,
   TOLERANCIA_DIAS: 15,

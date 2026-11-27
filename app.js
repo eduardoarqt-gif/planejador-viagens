@@ -1,11 +1,11 @@
-import { parseMoneyExpression, calculateBalances, settle, expenseTotal } from "./core.js?v=66";
-import { state, hooks, save, removeItem, setTemplate, replaceAll, normalizeTrip, syncLinkedCosts, BOOKING_CAT, getLifePlaces, getCachedLifePlaces, uid, sync, syncToken, setSyncToken, getStatus, getFileBlob, DEFAULT_CHECKLIST } from "./data.js?v=66";
-import { geocodeCity, geocodeOptions, cityWeather, weatherIcon, fxRate, searchPlaces, loadLeaflet, todayISO, addDays, diffDays } from "./services.js?v=66";
-import { ask, toast, brl, esc, plural, num } from "./ui.js?v=66";
-import { nearbyAttractions, googleKey, setGoogleKey, otmKey, setOtmKey, swipeDeck, planDays, fmtDur, travelMins, km } from "./descobrir.js?v=66";
-import { LICENCA_CFG } from "./licenca_config.js?v=66";
-import { estadoLicenca, instalarTexto, ativarPorCodigo, renovarOnline, removerLicenca, LicencaInvalida } from "./licenca.js?v=66";
-import { flightCfg, setFlightCfg, providerLabel, cleanFlightNo, fetchFlight, flightView, needsAuto, legKey, fmtDelay, FLIGHT_ERRORS } from "./voos.js?v=66";
+import { parseMoneyExpression, calculateBalances, settle, expenseTotal } from "./core.js?v=68";
+import { state, hooks, save, removeItem, setTemplate, replaceAll, normalizeTrip, syncLinkedCosts, BOOKING_CAT, getLifePlaces, getCachedLifePlaces, uid, sync, syncToken, setSyncToken, getStatus, getFileBlob, DEFAULT_CHECKLIST } from "./data.js?v=68";
+import { geocodeCity, geocodeOptions, cityWeather, weatherIcon, fxRate, searchPlaces, loadLeaflet, todayISO, addDays, diffDays } from "./services.js?v=68";
+import { ask, toast, brl, esc, plural, num } from "./ui.js?v=68";
+import { nearbyAttractions, googleKey, setGoogleKey, otmKey, setOtmKey, swipeDeck, planDays, fmtDur, travelMins, km } from "./descobrir.js?v=68";
+import { LICENCA_CFG } from "./licenca_config.js?v=68";
+import { estadoLicenca, instalarTexto, ativarPorCodigo, renovarOnline, removerLicenca, LicencaInvalida } from "./licenca.js?v=68";
+import { flightCfg, setFlightCfg, providerLabel, cleanFlightNo, fetchFlight, flightView, needsAuto, legKey, fmtDelay, FLIGHT_ERRORS } from "./voos.js?v=68";
 
 const CATEGORIES = ["Passagens", "Hospedagem", "Transporte", "Alimentação", "Passeios", "Compras", "Seguro", "Chip/Internet", "Câmbio e taxas", "Outros"];
 const CAT_ICON = { Passagens: "✈️", Hospedagem: "🛏️", Transporte: "🚗", Alimentação: "🍽️", Passeios: "🎟️", Compras: "🛍️", Seguro: "🛡️", "Chip/Internet": "📶", "Câmbio e taxas": "💱", Outros: "•" };
